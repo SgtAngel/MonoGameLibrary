@@ -1,0 +1,27 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+## MonoGame build output
+Content/bin/
+Content/obj/
+
+## Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+## Build and test artifacts
+artifacts/
+TestResults/
+coverage/
+
+## OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
