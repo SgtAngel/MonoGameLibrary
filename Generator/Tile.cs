@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using Microsoft.Xna.Framework;
 using MonoGameLibrary.Graphics;
@@ -56,6 +57,10 @@ public abstract class Tile(Vector2 axialPosition, int elevation, int moisture, i
     }
 
     public static Vector2 ToOddR(Vector2 vector) => ToOddR((int)vector.X, (int)vector.Y);
+
+    public static int HexAxialDistance(Vector2 v1, Vector2 v2) => (int)(Math.Abs(v1.X - v2.X)
+        + Math.Abs(v1.X + v1.Y - v2.X - v2.Y)
+        + Math.Abs(v1.Y - v2.Y)) / 2;
 
     public virtual void Update(GameTime gameTime)
     {

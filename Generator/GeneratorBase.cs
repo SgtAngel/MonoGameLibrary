@@ -21,7 +21,7 @@ public abstract class GeneratorBase<T, K> where T : Enum where K : Tile
 #pragma warning restore CA1416 // Validate platform compatibility
     }
 
-    public static readonly Dictionary<Directions, Vector2> DirectionsSquareFlatTop = new()
+    public static readonly SortedDictionary<Directions, Vector2> DirectionsSquareFlatTop = new()
     {
         {Directions.North, new(0,-1)},
         {Directions.NorthEast, new(1,-1)},
@@ -33,7 +33,7 @@ public abstract class GeneratorBase<T, K> where T : Enum where K : Tile
         {Directions.NorthWest, new(-1,-1)}
     };
 
-    public static readonly Dictionary<Directions, Vector2> DirectionsHexPointTop = new()
+    public static readonly SortedDictionary<Directions, Vector2> DirectionsHexPointTop = new()
     {
         {Directions.NorthEast, new(1,-1)},
         {Directions.East, new(1,0)},
@@ -43,7 +43,7 @@ public abstract class GeneratorBase<T, K> where T : Enum where K : Tile
         {Directions.NorthWest, new(0,-1)}
     };
 
-    public static readonly Dictionary<Directions, Vector2> DirectionsHexFlatTop = new()
+    public static readonly SortedDictionary<Directions, Vector2> DirectionsHexFlatTop = new()
     {
         {Directions.North, new(0,-1)},
         {Directions.NorthEast, new(1,-1)},
