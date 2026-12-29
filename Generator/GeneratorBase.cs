@@ -4,7 +4,7 @@ using System.Drawing;
 using Microsoft.Xna.Framework;
 namespace MonoGameLibrary.Generator;
 
-public abstract class GeneratorBase<T, K> where T : Enum where K : Tile
+public abstract class GeneratorBase<T> where T : Tile
 {
     protected static Random Random { get; private set; } = new Random();
     protected static int RandomInt(int min, int max) => Random.Next(min, max);
@@ -53,7 +53,7 @@ public abstract class GeneratorBase<T, K> where T : Enum where K : Tile
         {Directions.NorthWest, new(-1,0)},
     };
 
-    public abstract List<K> Generate(T type, int size, Vector2 position);
+    public abstract List<T> Generate(int size, Vector2 position);
 
     protected enum ClimateType
     {
